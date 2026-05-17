@@ -1,0 +1,33 @@
+{
+  "name": "autocommit-cli",
+  "version": "1.0.0",
+  "description": "CLI herramienta de productividad para devs: detecta cambios, hace commit automático inteligente y push a GitHub",
+  "bin": {
+    "autocommit": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "git",
+    "automation",
+    "productivity",
+    "commit",
+    "developer-tools"
+  ],
+  "author": "Automaton Mío <dev@automaton.io>",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "simple-git": "^3.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
